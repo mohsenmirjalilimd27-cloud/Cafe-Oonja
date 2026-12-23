@@ -1,0 +1,15 @@
+{
+  "appId": "com.cafeoonja.app",
+  "appName": "cafeoonja",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#111111",
+  "android": {
+    "backgroundColor": "#111111",
+    "allowMixedContent": false,
+    "captureInput": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
